@@ -1,4 +1,4 @@
-# Olá, eu sou João Marcos França 👋
+# Olá, eu sou João Marcos França
 
 🎓 Formado em Administração de Empresas pela FACCAT  
 💻 Estudante de Desenvolvimento de Sistemas na ETEC Prof. Massuyuki Kawano  
